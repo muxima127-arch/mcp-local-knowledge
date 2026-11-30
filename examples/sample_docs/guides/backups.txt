@@ -1,0 +1,8 @@
+Backup policy
+
+Databases are backed up nightly at 02:00 UTC.
+Backups are kept for 30 days and then deleted.
+
+Restore drill
+Run a restore drill once per quarter.
+Record the time it took and any manual steps that were needed.
